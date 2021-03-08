@@ -1,0 +1,17 @@
+### Benefícios
+* Bem estar e Qualidade de vida
+* Tornar o hobby da jardinagem acessível
+* Melhorar a experiência de plantar em casas e ambientes urbanos
+* Educação Alimentar
+
+### Riscos
+* Incerteza sobre demanda
+* Acesso a infraestrutura e recursos
+* Retorno depende de clientes realizarem assinatura
+* Necessidade de baratear a criação de sensores específicos 
+* Não temos profissionais de Design
+* Rgionalização do preço
+
+### Vantagens
+* Concorrentes fracos (negócio e usabilidade)
+* Mercado praticamente inexplorado de forma séria
