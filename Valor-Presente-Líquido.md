@@ -1,6 +1,5 @@
-# Business Case 
+# Valor Presente Líquido
 
-Tabela de VPL
 | Periodo | Usuários | Assinantes | Receita     | VP - Receita | Despesa     | VP - Despesa |
 |---------|----------|------------|-------------|--------------|-------------|--------------|
 | 1       | 0        | 0          | R$ 0,00     | R$ 0,00      | R$ 3.600,00 | R$ 3.529,41  |
