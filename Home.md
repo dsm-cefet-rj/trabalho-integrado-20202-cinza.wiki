@@ -36,3 +36,5 @@ VPL = - R$73.366,15
 O projeto não se pagaria no período determinado. 
 
 IDC = 0,202
+
+Link para a planilha: https://docs.google.com/spreadsheets/d/1cd_JeRsKRl3ibeHTZ7msfMrH_tjjepohPnHRJNXRRuY/edit?usp=sharing
