@@ -18,6 +18,7 @@
 * Possibilidade para gamificação
 
 ## Propostas de modificações no plano de negócios
-* Entender o produto como um serviço para baleias ou como uma ferramenta profissional ==> Assinatura de R$ 200,00 salva o projeto!
+* Entender o produto como um serviço para baleias ou como uma ferramenta profissional
+  * Assinatura de R$ 200,00 salva o projeto!
 * Investir em gamificação
 * Parceria com instituições que lucrem com o impacto do app
