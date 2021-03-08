@@ -10,8 +10,9 @@
 * Retorno depende de clientes realizarem assinatura
 * Necessidade de baratear a criação de sensores específicos 
 * Não temos profissionais de Design
-* Rgionalização do preço
+* Regionalização dos preços e valores
 
 ### Vantagens
 * Concorrentes fracos (negócio e usabilidade)
 * Mercado praticamente inexplorado de forma séria
+* Possibilidade para gamificação
