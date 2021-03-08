@@ -3,7 +3,7 @@
 ### Custo por Instalação
 | Valor de Aquisição | Quantidade Comprada | Churn Rate | Lucro   |
 |--------------------|---------------------|------------|---------|
-| R$ 11,55           | 30                  | 30,00%     | R$ 2,00 |
+| R$ 11,55           | 30                  | 30%        | R$ 2,00 |
 
 ***
 
