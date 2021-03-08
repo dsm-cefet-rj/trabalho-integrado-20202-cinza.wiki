@@ -21,5 +21,6 @@
 * Entender o produto como um serviço para baleias ou como uma ferramenta profissional
   * Assinatura de R$ 200,00 salva o projeto!
 * Migrar totalmente de site para App
+  * Ads Interstitial e Rewarded
 * Investir em gamificação
 * Parceria com instituições que lucrem com o impacto do app
