@@ -16,3 +16,8 @@
 * Concorrentes fracos (negócio e usabilidade)
 * Mercado praticamente inexplorado de forma séria
 * Possibilidade para gamificação
+
+## Propostas de modificações no plano de negócios
+* Entender o produto como um serviço para baleias
+* Investir em gamificação
+* Parceria com instituições que lucrem com o impacto do app
