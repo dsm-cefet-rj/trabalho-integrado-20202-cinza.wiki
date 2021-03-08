@@ -6,6 +6,7 @@
     * Irrigação
     * Adubagem
     * Estimativa de vida das plantas
+* Parceria com profissionais de outras áreas/disciplinas
 
 ## Adaptação para Modelo de negócios da disciplina
 * Desenvolvimento de sensores não será considerado
