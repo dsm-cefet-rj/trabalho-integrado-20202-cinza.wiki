@@ -1,0 +1,2 @@
+# Estrutura Analítica do Projeto
+![Diagrama da estrutura analítica do projeto, com os respectivos custos de cada tarefa](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-cinza/blob/main/docs/WBS.jpg)
