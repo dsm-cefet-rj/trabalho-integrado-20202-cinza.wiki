@@ -3,14 +3,14 @@
 ### Custo por Instalação
 | Valor de Aquisição | Quantidade Comprada | Churn Rate | Lucro   |
 |--------------------|---------------------|------------|---------|
-| R$ 11,55           | 30                  | 30%        | R$ 2,00 |
+| R$ 11,55           | 50                  | 30%        | R$ 2,00 |
 
 ***
 
 ### Custo por Assinatura
 | Valor de Aquisição | Quantidade Comprada | Churn Rate | Lucro    |
 |--------------------|---------------------|------------|----------|
-| R$ 260,00          | 5                   | 10%        | R$ 50,00 |
+| R$ 260,00          | 20                  | 10%        | R$ 50,00 |
 
 # Investimentos em Aquisição
 
