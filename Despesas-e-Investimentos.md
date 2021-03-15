@@ -18,4 +18,4 @@
 ### Investimentos: R$ 1.646,50
 | Investimento em usuário |
 |-------------------------|
-| R$ 1.646,50             |
+| R$ 5.777,50             |
