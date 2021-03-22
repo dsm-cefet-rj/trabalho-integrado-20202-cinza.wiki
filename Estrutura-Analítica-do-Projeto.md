@@ -1,3 +1,3 @@
 # Estrutura Analítica do Projeto
-![Diagrama da estrutura analítica do projeto, com os respectivos custos de cada tarefa](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-cinza/blob/main/docs/WBS-ProjectLibre.jpg)
-[Clique para ver a imagem em detalhes](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-20202-cinza/main/docs/WBS-ProjectLibre.jpg)
+![Diagrama da estrutura analítica do projeto, com os respectivos custos de cada tarefa](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-cinza/blob/main/docs/EAP-JardimCinza-1.jpg)
+[Clique para ver a imagem em detalhes](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-20202-cinza/main/docs/EAP-JardimCinza-1.jpg)
