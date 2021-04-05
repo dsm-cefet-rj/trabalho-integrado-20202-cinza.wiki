@@ -16,3 +16,5 @@ Despesas previstas no desenvolvimento do projeto e em sua manutenção
 
  ---
 **Orçamento previsto para um período de um ano : R$ 49.296,00**
+
+[Para informações adicionais de tempo e valores, consulte a rede do projeto aqui](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-20202-cinza/main/docs/Rede-ProjectLibre.jpg)
