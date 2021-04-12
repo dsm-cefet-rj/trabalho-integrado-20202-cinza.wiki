@@ -34,8 +34,8 @@
 | 4        | Redução de Escopo                          | O escopo apresentado pelos desenvolvedores é muito ambicioso, portanto há um grande risco dele não caber no fluxo de trabalho real final.                                                                             | 5       | 75%           | 5              | 4                   | 32                   | R$ 256,00   |
 | 5        | Complicações com as tecnologias do projeto | Devido as demandas acadêmicas, o projeto precisa utilizar tecnologias específicas com as quais os desenvolvedores não possuem experiência alguma.                                                                     | 3       | 40%           | 8              | 4                   | 32                   | R$ 256,00   |
 
-Valor total: R$ 2.560,00
-Orçamento: 16.272,00
-Valor do Homem-Hora: R$ 8,00
+* Valor total: R$ 2.560,00
+* Orçamento: 16.272,00
+* Valor do Homem-Hora: R$ 8,00
 
-![Link para planilha com os riscos](https://docs.google.com/spreadsheets/d/1G8gvOE0hSRZpskD-fhDuwC-5bnCLDoE0mRTpCEX70BA/edit#gid=1287070512)
+[Link para planilha com os riscos](https://docs.google.com/spreadsheets/d/1G8gvOE0hSRZpskD-fhDuwC-5bnCLDoE0mRTpCEX70BA/edit#gid=1287070512)
