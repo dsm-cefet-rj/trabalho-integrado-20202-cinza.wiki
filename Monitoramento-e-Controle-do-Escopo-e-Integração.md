@@ -19,6 +19,8 @@
 
 ![Relatório de Monitoramento e Mudanças](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-cinza/blob/main/docs/Cronograma_SolicitaMudanca_JardimCinza.jpg)
 
+[Clique para ver a imagem com mais detalhes](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-20202-cinza/main/docs/Cronograma_SolicitaMudanca_JardimCinza.jpg)
+
 **Informações Adicionais**
 
 O projeto se encontra extremamente atrasado e inviabilizado para o mercado.
