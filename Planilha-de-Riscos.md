@@ -2,6 +2,16 @@
 
 ![Diagrama da estrutura analítica do projeto, com os respectivos custos de cada tarefa](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-cinza/blob/main/docs/planilha_riscos.png)
 
+## Índices de Probabilidade
+| Índices de Probabilidade |           |             |             |
+|--------------------------|-----------|-------------|-------------|
+| Nivel                    | Intervalo | Escala      | Tempo       |
+| 5                        | >70%      | Muito Alto  | >15 dias    |
+| 4                        | 51-70%    | Alto        | 10-15 dias  |
+| 3                        | 21-50%    | Médio       | 5-10 dias   |
+| 2                        | 11-30%    | Baixo       | 3-5 dias    |
+| 1                        | 1-10%     | Muito Baixo | 1-3 dias    |
+| 0                        | <1%       | Nulo        | Sem mudança |
 
 ## Planilha Qualitativa
 
