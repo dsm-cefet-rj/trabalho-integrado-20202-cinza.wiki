@@ -7,7 +7,7 @@ Despesas previstas no desenvolvimento do projeto e em sua manutenção
      - Segunda fase : R$ 4.800,00 | 200 Horas
   - Estimativa de Atrasos e Correções de Erros : R$ 1.920,00 | 80 Horas
   - Horários relacionado a comunicação : R$ 1.872,00 | 78 Horas 
-  - Reserva para Riscos: R$ 2.560,00 | 320 horas
+  - Reserva para Contingência: R$ 2.560,00 | 320 horas
  ---
 **Orçamento previsto para o projeto : R$ 18.832,00**
 
