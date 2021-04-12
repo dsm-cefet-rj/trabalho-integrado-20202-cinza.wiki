@@ -35,6 +35,7 @@
 | 5        | Complicações com as tecnologias do projeto | Devido as demandas acadêmicas, o projeto precisa utilizar tecnologias específicas com as quais os desenvolvedores não possuem experiência alguma.                                                                     | 3       | 40%           | 8              | 4                   | 32                   | R$ 256,00   |
 
 * Valor total dos riscos: R$ 2.560,00
+* Horas totais: 320 horas
 * Valor do Homem-Hora: R$ 8,00
 
 [Link para planilha com os riscos](https://docs.google.com/spreadsheets/d/1G8gvOE0hSRZpskD-fhDuwC-5bnCLDoE0mRTpCEX70BA/edit#gid=1287070512)
