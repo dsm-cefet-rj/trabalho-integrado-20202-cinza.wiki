@@ -68,3 +68,4 @@ No caso de ser decidido continuar com o projeto, o escopo precisa sofrer muitos 
 | MongoDB                                                              | R$ 0,00     |
 | VA =                                                                 | R$ 2.112,00 |
 
+Planilha com cálculos: [Planilha com cálculos](https://docs.google.com/spreadsheets/d/1cd_JeRsKRl3ibeHTZ7msfMrH_tjjepohPnHRJNXRRuY/edit?usp=sharing)
