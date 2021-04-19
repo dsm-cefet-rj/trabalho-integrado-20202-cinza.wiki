@@ -5,7 +5,7 @@ Despesas previstas no desenvolvimento do projeto e em sua manutenção
 
 | Item                  | Custo        | Horas |
 |-----------------------|--------------|-------|
-| Profissional          | R$ 12.480,00 | 520   |
+| Desenvolvimento       | R$ 12.480,00 | 520   |
 | Riscos Planejados     | R$ 3.792,00  | 158   |
 | Riscos Não Planejados | R$ 2.560,00  | 320   |
 | Total:                | R$ 18.832,00 | 998   |
