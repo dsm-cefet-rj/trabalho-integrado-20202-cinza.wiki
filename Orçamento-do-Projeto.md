@@ -2,6 +2,7 @@
 Despesas previstas no desenvolvimento do projeto e em sua manutenção
 
 * **Despesas para desenvolvimento do projeto**
+
 | Item                  | Custo        | Horas |
 |-----------------------|--------------|-------|
 | Profissional          | R$ 12.480,00 | 520   |
@@ -10,6 +11,7 @@ Despesas previstas no desenvolvimento do projeto e em sua manutenção
 | Total:                | R$ 18.832,00 | 998   |
 
 * **Despesas para operação mensal**
+
 | Item                | Custo      |
 |---------------------|------------|
 | Hospedagem de site  | R$ 10,00   |
